@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ChatGPT (Sign in with ChatGPT)",
+    "description": "Use Sign in with ChatGPT to add and manually switch workspaces. Only the selected workspace's authorized plan is used. Switching affects all sessions sharing this account store.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,25 @@
+# Local dependency installation
+/node_modules/
+
+# Local npm diagnostics and package archives
+npm-debug.log*
+*.tgz
+!/downloads/dsh-chatgpt-siwc-2.3.1-workspaces.7.tgz
+
+# Local credentials, private settings and diagnostics
+**/node_modules/
+.dsh/
+.env
+.env.*
+.npmrc
+accounts.json*
+*.log
+*.pem
+*.key
+
+# Local patch & release archives (kept in working folder, not published)
+/patches/
+/releases/
+
+# Surgeon edit journal (per-workspace, never committed)
+.surgeon/

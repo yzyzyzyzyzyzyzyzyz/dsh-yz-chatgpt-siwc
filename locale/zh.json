@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ChatGPT（通过 ChatGPT 登录）",
+    "description": "通过 OpenAI 官方 Sign in with ChatGPT 登录，添加并手动切换多个工作空间。每次只使用当前工作空间获准的套餐额度。切换会影响共用此登录存储的所有会话。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
